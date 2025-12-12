@@ -1,15 +1,21 @@
 import "./button.css";
 
-export default function Button({ variant, children, onClick, disabled }) {
+export default function Button({
+  variant = "primary",
+  children,
+  onClick,
+  disabled,
+}) {
+  const isValid =
+    variant === "primary" || variant === "secondary" || variant === "outline";
+
+  if (!isValid) {
+    return <button className="button">{children}</button>;
+  }
+
   return (
     <button
-      className={`button ${
-        variant === "secondary"
-          ? "secondary"
-          : variant === "outline"
-          ? "outline"
-          : "primary"
-      } ${disabled ? "disabled" : ""}`}
+      className={`button ${variant} ${disabled ? "disabled" : ""}`}
       onClick={onClick}
       disabled={disabled}
     >
