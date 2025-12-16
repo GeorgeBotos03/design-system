@@ -1,0 +1,62 @@
+.card {
+  background-color: #1f2933;       
+  color: #f9fafb;
+  border-radius: 16px;
+  padding: 20px 24px;
+  max-width: 420px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  margin-top: 10px;
+}
+
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+
+.card-avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+
+.card-avatar-placeholder {
+  background: #4b5563;             
+}
+
+
+.card-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.card-headline {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.card-subtitle {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: #9ca3af;
+}
+
+
+.card-description {
+  margin-top: 12px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #e5e7eb;
+}
+
+
+.card-extra {
+  margin-top: 16px;
+}

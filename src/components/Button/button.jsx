@@ -6,7 +6,7 @@ export default function Button({
   onClick,
   disabled,
 }) {
-  const isValid =
+  const isValid = 
     variant === "primary" || variant === "secondary" || variant === "outline";
 
   if (!isValid) {
