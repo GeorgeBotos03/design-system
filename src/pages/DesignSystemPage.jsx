@@ -1,6 +1,7 @@
 import React from "react";
 import Button from "../components/Button/button";
 import Card from "../components/card/card";
+import Badge from "../components/Badge/badge"
 
 export default function DesignSystemPage() {
   function handleClick() {
@@ -27,6 +28,13 @@ export default function DesignSystemPage() {
         description="Please add your content here. Keep it short and simple. And smile :)"
         
       ></Card>
+
+       <Badge variant="primary">New</Badge>{""}
+      <Badge variant="success">Active</Badge>{""}
+      <Badge variant="warning">Draft</Badge>{""}
+      <Badge variant="danger" >Error</Badge>
+
+      <Badge variant="primary" size="sm">Beta</Badge>
       
     </div>
   );
